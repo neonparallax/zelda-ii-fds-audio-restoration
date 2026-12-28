@@ -1,0 +1,9 @@
+*.nes
+*.fds
+*.rom
+*.pkl
+*.sav
+*.state
+__pycache__/
+work/
+.DS_Store
